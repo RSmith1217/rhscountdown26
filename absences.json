@@ -1,7 +1,70 @@
 {
   "source": "https://app.ridgewood.k12.nj.us/",
   "updatedFor": "November 30, 2026",
-  "updatedAt": "2026-11-30T12:14:24Z",
-  "hasNoAbsences": true,
-  "absences": []
+  "updatedAt": "2026-12-01T01:47:02Z",
+  "hasNoAbsences": false,
+  "absences": [
+    {
+      "name": "L. Rosenfeld",
+      "summary": "AM ONLY - 2 ONLY, Report to 1",
+      "details": [
+        {
+          "label": "Online Assignment",
+          "value": "2 ONLY"
+        },
+        {
+          "label": "Report to",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "name": "R. Pearson",
+      "summary": "5 ONLY, Report to 2,3,6,7",
+      "details": [
+        {
+          "label": "Online Assignment",
+          "value": "5 ONLY"
+        },
+        {
+          "label": "Report to",
+          "value": "2,3,6, 7"
+        }
+      ]
+    },
+    {
+      "name": "M. Maksimov",
+      "summary": "6 ONLY - Report to 1, 2, 7",
+      "details": [
+        {
+          "label": "Online Assignment",
+          "value": "6 ONLY"
+        },
+        {
+          "label": "Report to",
+          "value": "1, 2, 7"
+        }
+      ]
+    },
+    {
+      "name": "K. Gallagher",
+      "summary": "PM ONLY - 5 ONLY",
+      "details": [
+        {
+          "label": "Online Assignment",
+          "value": "5 ONLY"
+        }
+      ]
+    },
+    {
+      "name": "R. Dawson",
+      "summary": "All Periods",
+      "details": [
+        {
+          "label": "Online Assignment",
+          "value": "All Periods"
+        }
+      ]
+    }
+  ]
 }
